@@ -28838,5 +28838,12 @@
     "author": "Arturs Bridaks",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Review changes and push them without the terminal.",
     "repo": "artursbridaks/easy-push"
+  },
+  {
+    "id": "multilingual-ocr",
+    "name": "Multilingual OCR",
+    "author": "Ahmed Alzuhair",
+    "description": "Multilingual extraction of texts from images",
+    "repo": "Ahmedexe/obsidian-images-ocr"
   }
 ]
